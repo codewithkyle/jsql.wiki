@@ -1,5 +1,3 @@
-# JSQL
-
 Access IndexedDB with SQL.
 
 ## Installation
