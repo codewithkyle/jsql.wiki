@@ -7,5 +7,5 @@ INSERT INTO table_name VALUES (value1, value2, value3)
 ### Example
 
 ```typescript
-await db.query("INSERT INTO table_name VALUES ($value1, $value2, $value3)", { value1: "my", value2: "cool" });
+await db.query("INSERT INTO table_name VALUES ($value1, $value2)", { value1: "my", value2: "cool" });
 ```
