@@ -1,0 +1,79 @@
+# JSQL
+
+Access IndexedDB with SQL.
+
+## Installation
+
+Install via NPM
+
+```bash
+npm i -S @codewithkyle/jsql
+```
+
+Install via CDN
+
+```javascript
+import db from "https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/jsql.js";
+```
+
+## Getting Started
+
+```javascript
+import db from "@codewithkyle/jsql";
+
+// Start the database
+db.start();
+
+// Override file URLs
+db.start({
+    scheam: "/scheam.json", // default
+    dbWorker: "/js/jsql.worker.js", // defaults to CDN
+    streamWorker: "/js/stream.worker.js", // defaults to CDN
+});
+```
+
+## Writing Queries
+
+```javascript
+// Query data from IndexedDB
+db.query("SELECT * FROM users LIMIT 10")
+    .then(users => {
+        users.map(user => { console.log(user) });
+    })
+    .catch(error => {
+        console.error(error);
+    });
+
+// Insert data into IndexedDB
+db.query("INSERT INTO users VALUES ($user1, $user2)", {
+    user1: {
+        name: "Frank",
+        email: "franky123@example.com",
+    },
+    user2: {
+        name: "April Summers",
+        email: "popartfan18@example.com",
+    }
+});
+
+// Build your own query object
+db.raw({
+    type: "SELECT",
+    function: null,
+    table: "users",
+    columns: ["*"],
+    offset: 0,
+    limit: null,
+    where: [
+        [
+            type: 1,
+            columns: {
+                name: ["Frank"],
+            },
+        ],
+    ],
+    values: null,
+    order: null,
+    set: null,
+});
+```
