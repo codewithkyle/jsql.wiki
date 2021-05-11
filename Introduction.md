@@ -10,13 +10,13 @@ JSQL is a JavaScript library built to provide access to the browsers IndexedDB d
 
 ## What Can JSQL do?
 
-- SQL can execute queries against a database
-- SQL can retrieve data from a database
-- SQL can insert records in a database
-- SQL can update records in a database
-- SQL can delete records from a database
-- SQL can create new databases
-- SQL can create new tables in a database
+- JSQL can execute queries against a database
+- JSQL can retrieve data from a database
+- JSQL can insert records in a database
+- JSQL can update records in a database
+- JSQL can delete records from a database
+- JSQL can create new databases
+- JSQL can create new tables in a database
 
 ## SQL is a Standard BUT....
 
