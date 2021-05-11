@@ -1,6 +1,6 @@
 ## What is JSQL?
 
-JSQL is a JavaScript library built to provide access to the browsers IndexedDB library using SQL query strings.
+JSQL is a JavaScript library built to provide access to the browsers IndexedDB database using SQL query strings.
 
 ## What is SQL?
 
