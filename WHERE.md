@@ -32,7 +32,7 @@ We will have to use the `IS NULL` and `IS NOT NULL` operators.
 SELECT * FROM table_name WHERE column_name IS NULL AND column_name IS NOT NULL
 ```
 
-## Search Operator
+## Search
 
 The `LIKE` operator is used in a `WHERE` clause to search for a specified pattern in a column.
 
