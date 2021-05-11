@@ -4,7 +4,7 @@ The `WHERE` clause is used to filter records. It is used to extract only those r
 SELECT * FROM table_name WHERE condition
 ```
 
-> Note: The `WHERE` clause is not only used in `SELECT` statements.
+> **Note:** the `WHERE` clause is not only used in `SELECT` statements.
 
 ## AND, OR and NOT Operators
 
