@@ -21,7 +21,7 @@ Conditions are performed using the strict (`===`) operator. If you need to provi
 SELECT * from Customers WHERE customerId = $id
 ```
 
-In JavaScript you will provide the parmeter to the parmeters object after your query:
+In JavaScript you will provide the parameter to the parameters object after your query:
 
 ```typescript
 const customer = await db.query("SELECT * from Customers WHERE customerId = $id", { id: 4 });
