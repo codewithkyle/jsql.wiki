@@ -1,3 +1,7 @@
+Worker CDN links:
+- [Latest jsql.work.js](https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/jsql.worker.js)
+- [Latest stream-parser.worker.js](https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/stream-parser.worker.js)
+
 ```javascript
 import db from "@codewithkyle/jsql";
 
