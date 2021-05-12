@@ -45,7 +45,8 @@ We could change our `keyPath` to something else. For example the `products` tabl
                     "key": "name"
                 },
                 {
-                    "key": "customerId"
+                    "key": "customerId",
+                    "unique": true
                 }
             ]
         }
