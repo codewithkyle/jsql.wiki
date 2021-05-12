@@ -62,6 +62,7 @@ Honestly, you have a few options available:
 1. Perform your complex queries on your actual SQL database.
 1. Switch to a proper SQL database implementation such as [sql.js](https://sql.js.org/#/) (SQLite via WASM)
 1. Fork this repository, implement this feature, and become the hero we need but don't deserve.
+1. Open an issue, beg others to implement it, then spew hate towards the development team when they don't focus on the feature you want.
 
 ## Using `NULL` Values?
 
