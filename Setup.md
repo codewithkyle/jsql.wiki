@@ -1,4 +1,4 @@
-We recommend downloading the worker JavaScript files from the jsDelivr CDN links.
+We recommend downloading the Web Worker JavaScript files from the jsDelivr CDN and hosting the files yourself. Ideally from your own server, your CDN, or through a service like [Cloudflare](https://developers.cloudflare.com/workers/tutorials/configure-your-cdn).
 
 ### JSQL Database Worker
 
