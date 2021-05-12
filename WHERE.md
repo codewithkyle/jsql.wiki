@@ -26,10 +26,16 @@ SELECT * from table_name WHERE condition = value AND NOT (condition = value OR c
 
 ## How to Test for NULL Values?
 
-We will have to use the `IS NULL` and `IS NOT NULL` operators.
+Use the `IS NULL` and `IS NOT NULL` operators.
 
 ```
 SELECT * FROM table_name WHERE column_name IS NULL AND column_name IS NOT NULL
+```
+
+Alternatively you could use parameter injection to provide the `null` value.
+
+```javascript
+await db.query("SELECT * FROM table_name WHERE column_name = $value", { value: null });
 ```
 
 ## Search
