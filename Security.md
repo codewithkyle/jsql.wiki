@@ -4,7 +4,7 @@ Data stored in IndexedDB restricts access to the origin domain preventing other 
 
 ## SQL Injection Attacks
 
-Queries are performed on the local dataset so if the user wants to SQL inject themselves they can. Developers should never ever ever **EVER** send constructed SQL queries directly to their server's database.
+Queries are performed on the local dataset so if the user wants to SQL inject themselves they can. Developers should never ever ever **EVER** send constructed SQL queries directly to their database server.
 
 ## Malicious Code Injections
 
