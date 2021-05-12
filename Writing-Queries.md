@@ -25,6 +25,8 @@ db.query("INSERT INTO users VALUES ($user1, $user2)", {
 
 ## Using the Query object
 
+We recommend **NOT** using the raw query function. The Query object is designed to be used by the library internally. The interface can and will be broken outside of major releases. Limit your usage to debugging.
+
 ```typescript
 // Build your own query object
 db.raw({
