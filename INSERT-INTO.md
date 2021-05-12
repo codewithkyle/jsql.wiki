@@ -21,7 +21,7 @@ In the query above we are inserting a new user into the `users` table. When perf
 
 ### How can we prevent this behavior?
 
-We could change our `keyPath` to something else. For example the `products` table (see [schema guide]((https://github.com/codewithkyle/jsql/wiki/Setup#schema))) uses a `keyPath` of `id` with the `id` column having `autoIncrement` set as true. If we adjust our schema we can insure that new users are always inserted instead of updated.
+We could change our `keyPath` to something else. For example the `products` table (see [schema guide](https://github.com/codewithkyle/jsql/wiki/Setup#schema))) uses a `keyPath` of `id` with the `id` column having `autoIncrement` set as true. If we adjust our schema we can insure that new users are always inserted instead of updated.
 
 ```json
 {
