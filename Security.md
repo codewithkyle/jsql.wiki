@@ -4,8 +4,8 @@ Data stored in IndexedDB restricts access to the origin domain preventing other 
 
 ## SQL Injection Attacks
 
-Queries are performed on the local dataset so if the user wants to SQL inject themselves they can. Developers should never ever ever **EVER** send constructed SQL queries directly to their database server.
+Queries are performed on the local dataset so if the end user wants to SQL inject themselves they can, it's their computer and their browser. Who are we to try and stop them. However, you should never ever ever **EVER** send SQL queries directly to your database server. Build a proper API with authentication.
 
 ## Malicious Code Injections
 
-Most modern browsers run scripts in a sandbox environment and it's the developers job to make sure they're not introducing sketchy libraries through 3rd party code. Also recommend that they download the worker scripts and host the files themselves.
+Most modern browsers run the sites JavaScript in a sandbox environment and it's your job to make sure you're not introducing sketchy libraries and 3rd party code into your application. We also recommend that you download the Web Worker scripts and host the files yourself instead of trusting the default CDN.
