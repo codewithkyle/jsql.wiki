@@ -54,4 +54,4 @@ We could change our `keyPath` to something else. For example the `products` tabl
 }
 ```
 
-This doesn't actually solve the underlying problem. For example if you provide a `user` model that contains an `id` key the `INSERT INTO` statement will still perform an `UPDATE` instead. This is simply a limitation of mapping SQL onto NoSQL.
+This doesn't actually solve the underlying problem. For example if you provide a `user` model that contains an `id` key the `INSERT INTO` statement will still perform an `UPDATE` instead. This is simply a limitation of mapping SQL onto NoSQL, however, using an `id` key as your `keyPath` with `autoIncrement` is still your best option for preforming proper `INSERT INTO` statements.
