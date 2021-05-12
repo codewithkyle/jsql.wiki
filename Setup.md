@@ -11,3 +11,49 @@ db.start({
     streamWorker: "/js/stream.worker.js", // defaults to CDN
 });
 ```
+
+## Schema
+
+You can control the IndexedDB schema through a static JSON file. You could also create an API endpoint if you need to lock users into different versions. Database changes are triggered by changing the `version` integer. When a version change is detected all local data will be deleted. We recommend syncing your database changes with your application update process allowing the user to restart or relaunch the app with the latest database schema, fresh data, and the latest JavaScript/CSS files.
+
+```json
+{
+    "name": "demo",
+    "version": 1,
+    "tables": [
+        {
+            "name": "users",
+            "keyPath": "uid",
+            "columns": [
+                {
+                    "key": "uid",
+                    "unique": true
+                },
+                {
+                    "key": "name"
+                },
+                {
+                    "key": "customerId"
+                }
+            ]
+        },
+        {
+            "name": "orders",
+            "keyPath": "id",
+            "columns": [
+                {
+                    "key": "id",
+                    "unique": true,
+                    "autoIncrement": true
+                },
+                {
+                    "key": "name"
+                },
+                {
+                    "key": "products"
+                }
+            ]
+        }
+    ]
+}
+```
