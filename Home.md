@@ -22,6 +22,7 @@
 - [Syntax](https://github.com/codewithkyle/jsql/wiki/Syntax)
 - [Ingesting Data](https://github.com/codewithkyle/jsql/wiki/Ingesting-Data)
 - [Writing Queries](https://github.com/codewithkyle/jsql/wiki/Writing-Queries)
+- [Security](https://github.com/codewithkyle/jsql/wiki/Security)
 
 ### Everything Else
 
