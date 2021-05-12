@@ -5,3 +5,27 @@
 1. [Setup](https://github.com/codewithkyle/jsql/wiki/Setup)
 1. [Learn the synatx](https://github.com/codewithkyle/jsql/wiki/Syntax)
 1. [Writing queries](https://github.com/codewithkyle/jsql/wiki/Writing-Queries)
+
+## Helpful Links
+
+### Statements
+
+- [INSERT INTO](https://github.com/codewithkyle/jsql/wiki/INSERT-INTO)
+- [SELECT](https://github.com/codewithkyle/jsql/wiki/SELECT)
+- [UPDATE](https://github.com/codewithkyle/jsql/wiki/UPDATE)
+- [DELETE](https://github.com/codewithkyle/jsql/wiki/DELETE)
+- [RESET](https://github.com/codewithkyle/jsql/wiki/RESET)
+
+### Guides
+
+- [Setup](https://github.com/codewithkyle/jsql/wiki/Setup)
+- [Syntax](https://github.com/codewithkyle/jsql/wiki/Syntax)
+- [Writing Queries](https://github.com/codewithkyle/jsql/wiki/Writing-Queries)
+
+### Everything Else
+
+- [WHERE](https://github.com/codewithkyle/jsql/wiki/WHERE)
+- [ORDER BY](https://github.com/codewithkyle/jsql/wiki/ORDER-BY)
+- [Pagination](https://github.com/codewithkyle/jsql/wiki/Pagination)
+- [SQL Functions](https://github.com/codewithkyle/jsql/wiki/SQL-Functions)
+- [UNION](https://github.com/codewithkyle/jsql/wiki/UNION)
