@@ -8,4 +8,4 @@ Queries are performed on the local dataset so if the end user wants to SQL injec
 
 ## Malicious Code Injections
 
-Most modern browsers run the sites JavaScript in a sandbox environment and it's your job to make sure you're not introducing sketchy libraries and 3rd party code into your application. We also recommend that you download the Web Worker scripts and host the files yourself instead of trusting the default CDN.
+Most modern browsers run the sites JavaScript in a sandbox environment so you don't typically need to worry about this too much. However, it's your job to make sure you're not introducing sketchy libraries and 3rd party code into your application. We also recommend that you download the Web Worker scripts and host the files yourself instead of trusting the CDN hasn't been compromised.
