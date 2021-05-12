@@ -6,7 +6,7 @@
 1. [Learn the synatx](https://github.com/codewithkyle/jsql/wiki/Syntax)
 1. [Writing queries](https://github.com/codewithkyle/jsql/wiki/Writing-Queries)
 
-## Helpful Links
+## Navigation
 
 ### Statements
 
