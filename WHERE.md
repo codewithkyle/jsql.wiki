@@ -46,4 +46,4 @@ The `LIKE` operator is used in a `WHERE` clause to search for a specified patter
 SELECT * FROM table_name WHERE column LIKE value
 ```
 
-> **Note:** Search uses a modified [Bitap algorithm](https://en.wikipedia.org/wiki/Bitap_algorithm) implemented via [Fuse.js](https://fusejs.io/). Also note that we've chosen to override the Fuse.js `ignoreLocation` default to true. This means that if the string contains the value at any location it will always be included in the results.
+> **Note:** Search uses a modified [Bitap algorithm](https://en.wikipedia.org/wiki/Bitap_algorithm) implemented via [Fuse.js](https://fusejs.io/). Also note that we've chosen to override the Fuse.js `ignoreLocation` default to true. This means that if the columns value contains the value at any location within the string it will always be included in the output.
