@@ -4,7 +4,7 @@ The `INSERT INTO` statement is used to insert new records in a table.
 INSERT INTO table_name VALUES (value1, value2, value3)
 ```
 
-### Known Limitations
+## Known Limitations
 
 Since JSQL runs on top of IndexedDB (a NoSQL database) the use of primary keys is slightly different than what you'd might expect. Let's review an example. If you haven't familiarized yourself with defining the local database schema please read the [scheam setup guide](https://github.com/codewithkyle/jsql/wiki/Setup#schema) first.
 
