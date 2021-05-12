@@ -1,6 +1,14 @@
-Worker CDN links:
-- [Latest jsql.work.js](https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/jsql.worker.js)
-- [Latest stream-parser.worker.js](https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/stream-parser.worker.js)
+We recommend downloading the worker JavaScript files from the jsDelivr CDN links.
+
+### JSQL Database Worker
+
+- [v1.x.x](https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/jsql.worker.js)
+
+### Stream Parser Worker
+
+- [v1.x.x](https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/stream-parser.worker.js)
+
+## JavaScript
 
 ```javascript
 import db from "@codewithkyle/jsql";
