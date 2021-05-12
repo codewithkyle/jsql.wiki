@@ -26,7 +26,28 @@ SELECT * FROM table_name WHERE condition = value AND NOT (condition = value OR c
 
 ### Known Limitations
 
-Currently JSQL is limited to single top level parenthesis groups and any query preformed with nested groups will result in a `Invalid Syntax` error. Support for nested groups is currently on the project roadmap.
+Currently JSQL is limited to single top level parenthesis groups and any query preformed with nested groups will result in a `Invalid Syntax` error. Support for nested groups is currently on the project roadmap. For now some queries can be written to work around this limitation. In the example below the top level parenthesis group is only a visual aid for developers, functionally the statement is the same as the on below it.
+
+```
+SELECT * FROM table_name WHERE (a=1 OR a=2) AND (b=1 AND (c=1 OR c=2))
+SELECT * FROM table_name WHERE (a=1 OR a=2) AND b=1 AND (c=1 OR c=2)
+```
+
+Since the `AND` operator requires the values on both sides to return true removing the top level parenthesis doesn't have an effect on the system. In the example below the same type of rewrite is applied to an `OR` operation.
+
+```
+SELECT * FROM table_name WHERE (a=1 OR a=2) AND (b=1 OR (c=1 OR c=2))
+SELECT * FROM table_name WHERE (a=1 OR a=2) AND (b=1 OR c=1 OR c=2)
+```
+
+Again, the top level parenthesis doesn't have an effect on the logic being performed, it's simply a visual aid. However, complex queries do sometimes require nested parenthesis like in the example below where we need to preform several `OR` and `AND` operations.
+
+```
+SELECT * FROM table_name WHERE (a=1 OR a=2) AND (b=1 OR (c=1 AND d=1) OR (d=2 AND e=1))
+SELECT * FROM table_name WHERE (a=1 OR a=2) AND b=1 OR (a=1 OR a=2) AND c=1 AND d=1 OR (a=1 OR a=2) AND d=2 AND e=1)
+```
+
+As you can see from the rewrite below the original operation we are still able to work around this limitation, however, it requires us to repeat the `(a=1 OR a=2)` check across three separate conditions.
 
 ## Using `NULL` Values?
 
