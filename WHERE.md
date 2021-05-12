@@ -15,16 +15,20 @@ The `WHERE` clause can be combined with `AND`, `OR`, and `NOT` operators. The `A
 - The `NOT` operator displays a record if the condition(s) is NOT TRUE.
 
 ```
-SELECT * from table_name WHERE condition = value OR condition = value
+SELECT * FROM table_name WHERE condition = value OR condition = value
 ```
 
 You can also combine the AND, OR and NOT operators along with using parenthesis to form complex expressions:
 
 ```
-SELECT * from table_name WHERE condition = value AND NOT (condition = value OR condition = value)
+SELECT * FROM table_name WHERE condition = value AND NOT (condition = value OR condition = value)
 ```
 
-## How to Test for NULL Values?
+### Known Limitations
+
+Currently JSQL is limited to single top level parenthesis groups and any query preformed with nested groups will result in a `Invalid Syntax` error. Support for nested groups is currently on the project roadmap.
+
+## Using `NULL` Values?
 
 Use the `IS NULL` and `IS NOT NULL` operators.
 
