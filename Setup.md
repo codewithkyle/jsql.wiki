@@ -6,7 +6,7 @@ We recommend downloading the Web Worker JavaScript files from the jsDelivr CDN a
 
 ### Stream Parser Worker
 
-- [v1.x.x](https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/stream-parser.worker.js)
+- [v1.x.x](https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/stream.worker.js)
 
 ## JavaScript
 
