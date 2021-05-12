@@ -54,6 +54,15 @@ SELECT * FROM table_name WHERE (a=1 OR a=2) AND b=1 OR (a=1 OR a=2) AND c=1 AND 
 
 Support for nested groups is currently on the project roadmap with the current goal being the addition of second level groups.
 
+#### What if I need support for deeply (3+ layer) nested groups?
+
+Honestly, you have a few options available:
+
+1. Write your queries to work within the current limitations.
+1. Perform your complex queries on your actual SQL database.
+1. Switch to a proper SQL database implementation such as [sql.js](https://sql.js.org/#/) (SQLite via WASM)
+1. Fork this repository, implement this feature, and become the hero we need but don't deserve.
+
 ## Using `NULL` Values?
 
 Use the `IS NULL` and `IS NOT NULL` operators.
