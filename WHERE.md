@@ -45,3 +45,5 @@ The `LIKE` operator is used in a `WHERE` clause to search for a specified patter
 ```
 SELECT * FROM table_name WHERE column LIKE value
 ```
+
+> **Note:** Fuzzy search uses a modified [Bitap algorithm](https://en.wikipedia.org/wiki/Bitap_algorithm) and is implemented via [Fuse.js](https://fusejs.io/concepts/scoring-theory.html).
