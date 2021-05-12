@@ -8,6 +8,14 @@
 
 ## Navigation
 
+### Guides
+
+- [Setup](https://github.com/codewithkyle/jsql/wiki/Setup)
+- [Syntax](https://github.com/codewithkyle/jsql/wiki/Syntax)
+- [Ingesting Data](https://github.com/codewithkyle/jsql/wiki/Ingesting-Data)
+- [Writing Queries](https://github.com/codewithkyle/jsql/wiki/Writing-Queries)
+- [Security](https://github.com/codewithkyle/jsql/wiki/Security)
+
 ### Statements
 
 - [INSERT INTO](https://github.com/codewithkyle/jsql/wiki/INSERT-INTO)
@@ -16,13 +24,6 @@
 - [DELETE](https://github.com/codewithkyle/jsql/wiki/DELETE)
 - [RESET](https://github.com/codewithkyle/jsql/wiki/RESET)
 
-### Guides
-
-- [Setup](https://github.com/codewithkyle/jsql/wiki/Setup)
-- [Syntax](https://github.com/codewithkyle/jsql/wiki/Syntax)
-- [Ingesting Data](https://github.com/codewithkyle/jsql/wiki/Ingesting-Data)
-- [Writing Queries](https://github.com/codewithkyle/jsql/wiki/Writing-Queries)
-- [Security](https://github.com/codewithkyle/jsql/wiki/Security)
 
 ### Everything Else
 
