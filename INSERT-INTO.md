@@ -31,12 +31,8 @@ We could change our `keyPath` to something else. For example the `products` tabl
         {
             "name": "users",
             "keyPath": "id",
+            "autoIncrement": true,
             "columns": [
-                {
-                    "key": "id",
-                    "unique": true,
-                    "autoIncrement": true
-                },
                 {
                     "key": "uid",
                     "unique": true
