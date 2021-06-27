@@ -29,6 +29,7 @@
 
 - [WHERE](https://github.com/codewithkyle/jsql/wiki/WHERE)
 - [ORDER BY](https://github.com/codewithkyle/jsql/wiki/ORDER-BY)
+- [GROUP BY](https://github.com/codewithkyle/jsql/wiki/GROUP-BY)
 - [Pagination](https://github.com/codewithkyle/jsql/wiki/Pagination)
 - [SQL Functions](https://github.com/codewithkyle/jsql/wiki/SQL-Functions)
 - [UNION](https://github.com/codewithkyle/jsql/wiki/UNION)
