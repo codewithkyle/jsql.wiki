@@ -6,22 +6,21 @@ SELECT * FROM table_name WHERE condition
 
 > **Note:** the `WHERE` clause is not only used in `SELECT` statements.
 
-## AND, OR and NOT Operators
+## AND / OR Operators
 
-The `WHERE` clause can be combined with `AND`, `OR`, and `NOT` operators. The `AND` and `OR` operators are used to filter records based on more than one condition:
+The `WHERE` clause can be combined with `AND` and `OR` operators. The `AND` and `OR` operators are used to filter records based on more than one condition:
 
 - The `AND` operator displays a record if all the conditions separated by `AND` are TRUE.
 - The `OR` operator displays a record if any of the conditions separated by `OR` is TRUE.
-- The `NOT` operator displays a record if the condition(s) is NOT TRUE.
 
 ```
 SELECT * FROM table_name WHERE condition = value OR condition = value
 ```
 
-You can also combine the AND, OR and NOT operators along with using parenthesis to form complex expressions:
+You can also combine the AND / OR operators along with using parenthesis to form complex expressions:
 
 ```
-SELECT * FROM table_name WHERE condition = value AND NOT (condition = value OR condition = value)
+SELECT * FROM table_name WHERE condition = value AND (condition = value OR condition = value)
 ```
 
 ### Known Limitations
