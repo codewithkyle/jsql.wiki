@@ -18,9 +18,9 @@ db.start();
 
 // Override file URLs
 db.start({
-    scheam: `${location.origin}/scheam.json`, // default
-    dbWorker: `${location.origin}/js/jsql.worker.js`, // defaults to CDN
-    streamWorker: `${location.origin}/js/stream.worker.js`, // defaults to CDN
+    scheam: `https://example.com/scheam.json`, // default
+    dbWorker: `https://example.com/js/jsql.worker.js`, // defaults to CDN
+    streamWorker: `https://example.com/js/stream.worker.js`, // defaults to CDN
 });
 ```
 
