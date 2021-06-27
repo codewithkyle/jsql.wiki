@@ -2,16 +2,16 @@ We recommend downloading the Web Worker JavaScript files from the jsDelivr CDN a
 
 ### JSQL Database Worker
 
-- [v1.x.x](https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/jsql.worker.js)
+- [v1.x.x](https://unpkg.com/@codewithkyle/jsql@1/jsql.worker.js)
 
 ### Stream Parser Worker
 
-- [v1.x.x](https://cdn.jsdelivr.net/npm/@codewithkyle/jsql@1/stream.worker.js)
+- [v1.x.x](https://unpkg.com/@codewithkyle/jsql@1/stream.worker.js)
 
 ## JavaScript
 
 ```javascript
-import db from "@codewithkyle/jsql";
+import db from "https://unpkg.com/@codewithkyle/jsql@1/jsql.js";
 
 // Start the database
 db.start();
