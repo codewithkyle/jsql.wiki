@@ -15,7 +15,7 @@ SELECT * FROM Customers
 
 ## Injecting Parameters
 
-Conditions are performed using the strict (`===`) operator. If you need to provide non-string values use parameter injections. In the following SQL statement the number `4` will be injected into the query:
+If you need to provide non-string values use parameter injections. In the following SQL statement the number `4` will be injected into the query:
 
 ```
 SELECT * from Customers WHERE customerId = $id
