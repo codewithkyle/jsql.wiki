@@ -62,6 +62,16 @@ Honestly, you have a few options available:
 1. Switch to a proper SQL database implementation such as [sql.js](https://sql.js.org/#/) (SQLite via WASM)
 1. Fork this repository, implement this feature, and become the hero we need but don't deserve.
 
+## Logical Operators
+
+When creating WHERE clauses you can use the following logical operators beyond the traditional `=` operator.
+
+```typescript
+type CheckOperation = "=" | "==" | "!=" | "!==" | ">" | "<" | ">=" | "<=" | "!>=" | "!<=" | "!>" | "!<" | "LIKE" | "INCLUDES" | "EXCLUDES"
+```
+
+> **Note**: these operators relate to the JavaScript operators where `=` would be `==` and `==` would be `===` so you'll need to watch our for the [whacky way JavaScript handles equality](https://github.com/denysdovhan/wtfjs#-examples).
+
 ## Using `NULL` Values?
 
 Use parameter injection to provide the `null` value.
