@@ -70,7 +70,7 @@ When creating `WHERE` clauses you can use the following logical operators beyond
 type CheckOperation = "=" | "==" | "!=" | "!==" | ">" | "<" | ">=" | "<=" | "!>=" | "!<=" | "!>" | "!<" | "LIKE" | "INCLUDES" | "EXCLUDES"
 ```
 
-> **Note**: these operators relate to the JavaScript operators where `=` would be `==` and `==` would be `===` so you'll need to watch our for the [whacky way JavaScript handles equality](https://github.com/denysdovhan/wtfjs#-examples).
+> **Note**: these operators relate to the JavaScript operators where `=` would be `==` and `==` would be `===` so you'll need to keep in mind the [whacky way JavaScript handles equality](https://github.com/denysdovhan/wtfjs#-examples).
 
 ## Using `NULL` Values?
 
