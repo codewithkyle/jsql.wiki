@@ -64,7 +64,7 @@ Honestly, you have a few options available:
 
 ## Logical Operators
 
-When creating WHERE clauses you can use the following logical operators beyond the traditional `=` operator.
+When creating `WHERE` clauses you can use the following logical operators beyond the traditional `=` operator.
 
 ```typescript
 type CheckOperation = "=" | "==" | "!=" | "!==" | ">" | "<" | ">=" | "<=" | "!>=" | "!<=" | "!>" | "!<" | "LIKE" | "INCLUDES" | "EXCLUDES"
