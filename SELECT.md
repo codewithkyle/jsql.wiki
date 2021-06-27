@@ -9,3 +9,13 @@ Here, column1 and column2 are the field names of the table you want to select da
 ```
 SELECT * FROM table_name
 ```
+
+## Unique Values
+
+You can use the `SELECT UNIQUE` or `SELECT DISTINCT` statement to retrieve an array of unique values from the database.
+
+```
+SELECT UNIQUE column FROM table_name
+```
+
+> **Note:** JSQL only supports selecting unique values from a single column.
