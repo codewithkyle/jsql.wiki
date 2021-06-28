@@ -72,7 +72,7 @@ type CheckOperation = "=" | "==" | "!=" | "!==" | ">" | "<" | ">=" | "<=" | "!>=
 
 > **Note**: these operators relate to the JavaScript operators where `=` would be `==` and `==` would be `===` so you'll need to keep in mind the [whacky way JavaScript handles equality](https://github.com/denysdovhan/wtfjs#-examples).
 
-## Using `NULL` Values?
+## Using `NULL` Values
 
 Use parameter injection to provide the `null` value.
 
