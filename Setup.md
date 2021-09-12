@@ -36,6 +36,7 @@ You can control the IndexedDB schema through a JSON file, API response, or hard 
         {
             "name": "users",
             "keyPath": "uid",
+            "persist": true,
             "columns": [
                 {
                     "key": "uid",
