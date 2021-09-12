@@ -26,3 +26,11 @@ In JavaScript you will provide the parameter to the parameters object after your
 ```typescript
 const customer = await db.query("SELECT * from Customers WHERE customerId = $id", { id: 4 });
 ```
+
+## Reserved Keywords
+
+Some keywords such as `ORDER` are reserved. If you wish to use a reserved keyword as a column name you will need to wrap the column name within square brackets `[ ]` when writing your SQL queries.
+
+```
+SELECT [order], name, uid FROM table_name ORDER BY [order] DESC
+```
