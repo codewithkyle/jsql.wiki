@@ -43,7 +43,8 @@ You can control the IndexedDB schema through a JSON file, API response, or hard 
                     "unique": true
                 },
                 {
-                    "key": "name"
+                    "key": "name",
+                    "default": "John Smith"
                 },
                 {
                     "key": "customerId"
